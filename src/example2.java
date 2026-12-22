@@ -1,4 +1,4 @@
-class beginningJava {
+class example2 {
     public static void main(String args[]){
         int num;
         num = 200;
@@ -13,6 +13,4 @@ class beginningJava {
  * ~ int num; ----> This declares a variable called 'num'
  * 
  * ~ num = 200; --> This assigns num the value 200.
- * 
- * ~
  */
